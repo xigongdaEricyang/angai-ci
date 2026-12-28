@@ -1,0 +1,160 @@
+{
+ "cache": [],
+ "refused": [
+  "jianzhichun/deckz-deckcraft",
+  "jianzhichun/dsh-plugin-gridz",
+  "jianzhichun/dsh-plugin-wordz",
+  "jianzhichun/fieldz-native-private",
+  "jianzhichun/figz-figcraft",
+  "jianzhichun/lightz-render-server",
+  "jianzhichun/photoz-photocraft",
+  "jianzhichun/vectorz-vectorcraft"
+ ],
+ "sealed": {
+  "jianzhichun/cadz-render-server": {
+   "deps": [
+    {
+     "id": "craft_render_host",
+     "repo": "jianzhichun/craft-render-host"
+    }
+   ],
+   "id": "CADZ_RENDER_SERVER",
+   "kind": "rust",
+   "mac": "intel",
+   "name": "cadz"
+  },
+  "jianzhichun/designz-render-server": {
+   "deps": [],
+   "id": "DESIGNZ_RENDER_SERVER",
+   "kind": "rust",
+   "mac": "apple-first",
+   "name": "designz"
+  },
+  "jianzhichun/dingz-dingtalkagentx": {
+   "deps": [],
+   "id": "DINGZ_DINGTALKX",
+   "kind": "python",
+   "name": "dingz"
+  },
+  "jianzhichun/earthz-rustgis": {
+   "deps": [],
+   "id": "EARTHZ_RUSTGIS",
+   "kind": "rust",
+   "mac": "apple-first",
+   "name": "earthz"
+  },
+  "jianzhichun/elecz-render-server": {
+   "deps": [],
+   "id": "ELECZ_RENDER_SERVER",
+   "kind": "rust",
+   "mac": "intel",
+   "name": "elecz"
+  },
+  "jianzhichun/feishuz-larkagentx": {
+   "deps": [],
+   "id": "FEISHUZ_LARKX",
+   "kind": "python",
+   "name": "feishuz"
+  },
+  "jianzhichun/fieldz-fieldcraft": {
+   "deps": [],
+   "id": "FIELDZ_FIELDCRAFT",
+   "kind": "rust",
+   "name": "fieldz"
+  },
+  "jianzhichun/homevm-zhezhengdingz": {
+   "deps": [],
+   "id": "ZHEZHENGDINGZ_ENGINE",
+   "kind": "python",
+   "name": "zhezhengdingz"
+  },
+  "jianzhichun/mailz-mailx": {
+   "deps": [],
+   "id": "MAILX_ENGINE",
+   "kind": "python",
+   "name": "mailx"
+  },
+  "jianzhichun/materialz-render-server": {
+   "deps": [],
+   "id": "MATERIALZ_RENDER_SERVER",
+   "kind": "rust",
+   "mac": "intel",
+   "name": "materialz"
+  },
+  "jianzhichun/paut-dsh": {
+   "deps": [],
+   "id": "PAUT_DSH",
+   "kind": "modules",
+   "name": "paut"
+  },
+  "jianzhichun/pcbz-engine": {
+   "deps": [],
+   "id": "PCBZ_ENGINE",
+   "kind": "rust",
+   "name": "pcbz"
+  },
+  "jianzhichun/pdfz-pdfcraft": {
+   "deps": [
+    {
+     "id": "craft_render_host",
+     "repo": "jianzhichun/craft-render-host"
+    }
+   ],
+   "id": "PDFZ_PDFCRAFT",
+   "kind": "rust",
+   "name": "pdfz"
+  },
+  "jianzhichun/redbookz-catbus": {
+   "members": {
+    "DOUYINZ_CATBUS": {
+     "deps": [],
+     "id": "DOUYINZ_CATBUS",
+     "kind": "node",
+     "name": "douyinz"
+    },
+    "REDBOOKZ_CATBUS": {
+     "deps": [],
+     "id": "REDBOOKZ_CATBUS",
+     "kind": "node",
+     "name": "redbookz"
+    },
+    "TIKTOKZ_CATBUS": {
+     "deps": [],
+     "id": "TIKTOKZ_CATBUS",
+     "kind": "node",
+     "name": "tiktokz"
+    }
+   }
+  },
+  "jianzhichun/solidz-render-server": {
+   "deps": [],
+   "id": "SOLIDZ_RENDER_SERVER",
+   "kind": "rust",
+   "name": "solidz"
+  },
+  "jianzhichun/texturez-render-server": {
+   "deps": [
+    {
+     "id": "craft_render_host",
+     "repo": "jianzhichun/craft-render-host"
+    }
+   ],
+   "id": "TEXTUREZ_RENDER_SERVER",
+   "kind": "rust",
+   "mac": "intel",
+   "name": "texturez"
+  },
+  "jianzhichun/wechatz-agent-wechat": {
+   "deps": [],
+   "id": "WECHATZ_WX",
+   "kind": "rust",
+   "name": "wechatz"
+  },
+  "jianzhichun/whatsappz-gowa": {
+   "deps": [],
+   "id": "WHATSAPPZ_GOWA",
+   "kind": "go",
+   "name": "whatsappz"
+  }
+ }
+}
