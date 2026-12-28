@@ -11,6 +11,12 @@
   "jianzhichun/vectorz-vectorcraft"
  ],
  "sealed": {
+  "jianzhichun/ang-client": {
+   "deps": [],
+   "id": "ANG_CLIENT",
+   "kind": "modules",
+   "name": "angclient"
+  },
   "jianzhichun/cadz-render-server": {
    "deps": [
     {
